@@ -1,0 +1,28 @@
+
+.navbar{
+    height: 70px;
+    width: 700ppx;
+    background-color: rgb(121, 5, 5);
+    display: flex;
+    
+   
+    
+}
+.logo{
+    color : white;
+    margin-left: 10px;
+   
+    
+}
+.search{
+    height: 40px;
+    width: 600px;
+    margin: 10px;
+    margin-left: 40px;
+}
+.link{
+    color: white;
+    text-decoration: none;
+    /* /* margin-top: 15px; */
+    margin-left: 28px;
+}
